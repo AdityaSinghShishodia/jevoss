@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.0](https://github.com/mertkayacs/jevoss/compare/v0.3.0...v0.4.0) (2026-12-26)
+
+
+### Features
+
+* **cli:** make bootstrap samples and seed configurable for compare ([#76](https://github.com/mertkayacs/jevoss/issues/76)) ([9f51c9e](https://github.com/mertkayacs/jevoss/commit/9f51c9e4cae9baac906ec24dd1375992baa851f9))
+
 ## [0.3.0](https://github.com/mertkayacs/jevoss/compare/v0.2.1...v0.3.0) (2026-12-26)
 
 
